@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" width="1000" height="420" font-family="Segoe UI, Arial, sans-serif">
+  <title>QamarFlow domain change impact (refactor plan)</title>
+  <desc>Domains edited by the 2026-11-27 refactor plan (docs/DOMAINS.md) and what a change affects. Orange: domain edited by the plan. Arrow: a change in the source forces review of the target.</desc>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#374151"/></marker></defs>
+  <rect width="1000" height="420" fill="#ffffff"/>
+  <text x="20" y="30" font-size="20" font-weight="bold" fill="#111827">Edited domains and what a change affects (all six edited by the plan)</text>
+  <g font-size="13" text-anchor="middle">
+    <rect x="40" y="70" width="200" height="56" rx="8" fill="#fed7aa" stroke="#c2410c"/><text x="140" y="95" font-weight="bold">SQLite schema</text><text x="140" y="113" font-size="11">replaces MongoDB</text>
+    <rect x="400" y="70" width="200" height="56" rx="8" fill="#fed7aa" stroke="#c2410c"/><text x="500" y="95" font-weight="bold">Identity</text><text x="500" y="113" font-size="11">next-auth to JWT + bcrypt</text>
+    <rect x="760" y="70" width="200" height="56" rx="8" fill="#fed7aa" stroke="#c2410c"/><text x="860" y="95" font-weight="bold">Media</text><text x="860" y="113" font-size="11">Unsplash moved server side</text>
+    <rect x="220" y="210" width="200" height="56" rx="8" fill="#fed7aa" stroke="#c2410c"/><text x="320" y="235" font-weight="bold">Workspace</text><text x="320" y="253" font-size="11">authz + transactional reorder</text>
+    <rect x="580" y="210" width="200" height="56" rx="8" fill="#fed7aa" stroke="#c2410c"/><text x="680" y="235" font-weight="bold">Cards</text><text x="680" y="253" font-size="11">placement service</text>
+    <rect x="220" y="330" width="200" height="56" rx="8" fill="#fed7aa" stroke="#c2410c"/><text x="320" y="355" font-weight="bold">Collaboration</text><text x="320" y="373" font-size="11">hashed, expiring tokens</text>
+    <rect x="580" y="330" width="200" height="56" rx="8" fill="#fed7aa" stroke="#c2410c"/><text x="680" y="355" font-weight="bold">Notifications</text><text x="680" y="373" font-size="11">outbox + rate limit</text>
+  </g>
+  <g stroke="#374151" stroke-width="1.5" fill="none" marker-end="url(#a)">
+    <path d="M200 126 L290 208"/><path d="M230 120 L620 208"/><path d="M160 126 L300 328"/>
+    <path d="M450 126 L350 208"/><path d="M550 126 L650 208"/><path d="M480 126 L340 328"/>
+    <path d="M800 126 L400 212"/>
+    <path d="M422 238 L578 238"/><path d="M320 266 L320 328"/>
+    <path d="M422 358 L578 358"/>
+  </g>
+</svg>

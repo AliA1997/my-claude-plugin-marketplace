@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="sans-serif" font-size="13">
+<title>my-lavish-axi domains edited by the UX review fixes (2026-11-28)</title>
+<rect width="760" height="400" fill="#fff"/>
+<text x="20" y="28" font-size="15" font-weight="bold" fill="#10131a">Domains edited on fix/ux-review-findings</text>
+<g font-size="12" fill="#10131a">
+<rect x="20" y="50" width="350" height="60" rx="6" fill="#fde8ea" stroke="#c1121f"/><text x="32" y="72">Review Session (core): EDITED</text><text x="32" y="92" fill="#555">sdk.js keyboard annotation, live store, chat, WS snapshot</text>
+<rect x="390" y="50" width="350" height="60" rx="6" fill="#fde8ea" stroke="#c1121f"/><text x="402" y="72">Identity and Access: EDITED</text><text x="402" y="92" fill="#555">sign-in page, sign-out scope, security headers</text>
+<rect x="20" y="130" width="350" height="60" rx="6" fill="#fde8ea" stroke="#c1121f"/><text x="32" y="152">Agent Interface (CLI): EDITED</text><text x="32" y="172" fill="#555">help, typos, next_steps, prune --yes, launcher</text>
+<rect x="390" y="130" width="350" height="60" rx="6" fill="#fde8ea" stroke="#c1121f"/><text x="402" y="152">Error Log and Observability: EDITED</text><text x="402" y="172" fill="#555">log dialog, notifications read-all, POST export, Pinecone ns</text>
+<rect x="20" y="210" width="350" height="60" rx="6" fill="#fde8ea" stroke="#c1121f"/><text x="32" y="232">Platform Shell: EDITED</text><text x="32" y="252" fill="#555">router errors, nav, 503 page, installers, CI, ux-check</text>
+<rect x="390" y="210" width="350" height="60" rx="6" fill="#eef4fb" stroke="#0b4f8a"/><text x="402" y="232">Feature Workflow: touched lightly</text><text x="402" y="252" fill="#555">breadcrumb reads workflow; stage snapshot on connect</text>
+<rect x="20" y="290" width="720" height="50" rx="6" fill="#f4f6f9" stroke="#999"/><text x="32" y="312">Docs (cross-cutting): README, CONTRIBUTING, SKILL.md, CHANGELOG, templates</text>
+<text x="20" y="370" fill="#555">Unchanged by request: Connect Claude dialog stays modal until Claude is connected (finding 2).</text>
+</g>
+</svg>

@@ -1,0 +1,5 @@
+- skillbench has no scripts/check.sh: verify with `npx tsc --noEmit`, `npx vitest run`, eslint on changed files, and `npx vite build -c vite.local-preview.config.ts` (main config fails on Windows due to the Lovable MCP plugin path check).
+- Parallel agents in one working tree: give each a strict file-ownership list and forbid git stash/checkout/reset; the orchestrator wires cross-agent seams (props/callbacks) afterwards.
+- Agents defined in ~/.claude/agents mid-session aren't spawnable until restart: use general-purpose agents told to read the definition file.
+- my-lavish-axi verify: `npm run typecheck`, `npm run lint`, `npm test`, `npm run build:app`, `npm run smoke` (no scripts/check.sh). Files may be CRLF: prefer the Edit tool over string-replace scripts.
+- Parallel agents must not run package installs concurrently (npm lock/corruption risk on slow installs): they report needed deps, orchestrator installs once.

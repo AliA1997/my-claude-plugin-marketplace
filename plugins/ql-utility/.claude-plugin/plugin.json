@@ -1,0 +1,6 @@
+{
+  "name": "ql-utility",
+  "version": "0.1.0",
+  "description": "Domain Driven Design implementation loop (/ddd-implement-loop) with its supporting skills: grilling for context, DDD evaluation and code implementation.",
+  "author": { "name": "Ali Alhaddad" }
+}

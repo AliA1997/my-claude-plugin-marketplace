@@ -1,12 +1,23 @@
 {
   "name": "my-claude-plugin-marketplace",
-  "owner": { "name": "AliA1997" },
+  "owner": {
+    "name": "AliA1997"
+  },
   "plugins": [
-    { "name": "agent-dock", "source": "./plugins/agent-dock", "description": "Pick and monitor helper agents, their tasks and token spend" },
+    {
+      "name": "agent-dock",
+      "source": "./plugins/agent-dock",
+      "description": "Pick and monitor helper agents, their tasks and token spend"
+    },
     {
       "name": "prompt-editor",
       "source": "./plugins/prompt-editor",
       "description": "Make the prompt box work like a text editor (Shift+Enter for a new line), the same for every prompt, with a helper-agent limit"
+    },
+    {
+      "name": "ql-utility",
+      "source": "./plugins/ql-utility",
+      "description": "Domain Driven Design implementation loop and its supporting skills"
     }
   ]
 }
